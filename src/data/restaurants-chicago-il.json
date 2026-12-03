@@ -100,7 +100,7 @@
             "phone": " 773.252.3211",
             "type": "Vegetarian",
             "sponsor": "",
-            "bestInTownAward": "Runnerup",
+            "bestInTownAward": "",
             "closed": "true",
             "yelpAlias": "the-chicago-diner-chicago-2"
         },
@@ -200,7 +200,7 @@
             },
             "phone": "773.235.8807",
             "type": "Vegetarian",
-            "sponsor": "Gold",
+            "sponsor": "",
             "bestInTownAward": "",
             "yelpAlias": ""
         },
@@ -252,7 +252,7 @@
             },
             "phone": "773.774.0276",
             "type": "Vegan",
-            "bestInTownAward": "Runnerup",
+            "bestInTownAward": "",
             "yelpAlias": "amitabul-chicago-5"
         },
         {
@@ -320,8 +320,8 @@
             },
             "phone": "773.275.8797",
             "type": "Vegan",
-            "bestInTownAward": "Top",
-            "sponsor": "Gold",
+            "bestInTownAward": "",
+            "sponsor": "",
             "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
         },
         {
@@ -637,7 +637,7 @@
             "phone": "773.935.6696",
             "type": "Vegetarian",
             "sponsor": "",
-            "bestInTownAward": "Runnerup",
+            "bestInTownAward": "",
             "yelpAlias": "the-chicago-diner-chicago"
         },
         {
@@ -703,7 +703,8 @@
             },
             "phone": "630.655.1021",
             "type": "Vegetarian",
-            "yelpAlias": "shree-restaurant-westmont"
+            "yelpAlias": "shree-restaurant-westmont",
+            "closed": "true"
         },
         {
             "id": "51",
@@ -804,7 +805,7 @@
             },
             "phone": "224.223.7133",
             "type": "Vegan",
-            "sponsor": "Gold",
+            "sponsor": "",
             "bestInTownAward": "",
             "closed": "true",
             "yelpAlias": "purple-sprout-cafe-wheeling-2"
@@ -919,7 +920,8 @@
             "type": "Vegan",
             "sponsor": "",
             "bestInTownAward": "",
-            "yelpAlias": "majani-restaurant-chicago"
+            "yelpAlias": "majani-restaurant-chicago",
+            "closed": "true"
         }, 
         {
             "id": "68",
@@ -1139,7 +1141,8 @@
             "type": "Vegetarian",
             "sponsor": "",
             "bestInTownAward": "",
-            "yelpAlias": "shree-restaurant-naperville"
+            "yelpAlias": "shree-restaurant-naperville",
+            "closed": "true"
         },
         {
             "id": "80",
@@ -1296,7 +1299,8 @@
             },
             "phone": "773.857.1588",
             "type": "Vegan",
-            "yelpAlias": "-"
+            "yelpAlias": "-",
+            "closed": "true"
         },
         {
             "id": "89",
@@ -2007,7 +2011,7 @@
             },
             "phone": "312.526.3548",
             "type": "Vegetarian",
-            "sponsor": "Gold",
+            "sponsor": "",
             "bestInTownAward": "",
             "closed": "true",
             "yelpAlias": "quesadilla-la-reyna-del-sur-chicago-2"
@@ -2247,7 +2251,8 @@
             "type": "Vegan",
             "sponsor": "",
             "bestInTownAward": "",
-            "yelpAlias": ""
+            "yelpAlias": "",
+            "closed": "true"
         },
         {
             "id": "146",
@@ -2317,8 +2322,8 @@
             },
             "phone": "847.380.6068",
             "type": "Vegan",
-            "bestInTownAward": "Top",
-            "sponsor": "Gold",
+            "bestInTownAward": "",
+            "sponsor": "",
             "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
         },
         {
@@ -2335,18 +2340,18 @@
             },
             "phone": "708.632.8003",
             "type": "Vegan",
-            "bestInTownAward": "Top",
-            "sponsor": "Gold",
+            "bestInTownAward": "",
+            "sponsor": "",
             "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
         },
         {
             "id": "251",
-            "name": "Luong-Loi Plant-based Restaurant",
+            "name": "Luong-Loi",
             "url": "https://hoangthienfoodsllc.wixsite.com/mysite",
             "latitude": "41.865408",
             "longitude": "-88.106510",
             "address": {
-                "address": "111 N Main St",
+                "address": "111 N. Main St",
                 "city": "Wheaton",
                 "state": "IL",
                 "zip": "60187"
