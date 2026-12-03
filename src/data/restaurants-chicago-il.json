@@ -2338,6 +2338,24 @@
             "bestInTownAward": "Top",
             "sponsor": "Gold",
             "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
+        },
+        {
+            "id": "251",
+            "name": "Luong-Loi Plant-based Restaurant",
+            "url": "https://hoangthienfoodsllc.wixsite.com/mysite",
+            "latitude": "41.865408",
+            "longitude": "-88.106510",
+            "address": {
+                "address": "111 N Main St",
+                "city": "Wheaton",
+                "state": "IL",
+                "zip": "60187"
+            },
+            "phone": "630.653.8250",
+            "type": "Vegan",
+            "sponsor": "",
+            "bestInTownAward": "",
+            "yelpAlias": ""
         }
    ]
 }
