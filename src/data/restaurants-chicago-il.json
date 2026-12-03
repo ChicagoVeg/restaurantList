@@ -308,7 +308,7 @@
         },
         {
             "id": "21",
-            "name": "Alice & Friends' Vegan Kitchen",
+            "name": "Alice & Friends' Vegan Kitchen - Edgewater",
             "url": "http://aliceandfriendsvegankitchen.com",
             "latitude": "41.987461",
             "longitude": "-87.660477",
@@ -553,7 +553,8 @@
             },
             "phone": "773.338.8160",
             "type": "Vegetarian",
-            "yelpAlias": ""
+            "yelpAlias": "",
+            "closed": "true"
         },
         {
             "id": "40",
@@ -618,7 +619,8 @@
             },
             "phone": "708.848.4226",
             "type": "Vegetarian",
-            "yelpAlias": "munch-oak-park-2"
+            "yelpAlias": "munch-oak-park-2",
+            "closed": "true"
         },
         {
             "id": "44",
@@ -784,6 +786,8 @@
             "phone": "847.678.8834",
             "type": "Vegetarian",
             "yelpAlias": "maoz-rosemont"
+            ,
+            "closed": "true"
         },
     
         {
@@ -1584,7 +1588,8 @@
             },
             "phone": "847.796.0430",
             "type": "Vegetarian",
-            "yelpAlias": "-"
+            "yelpAlias": "-",
+            "closed": "true"
         },
         {
             "id": "108",
@@ -1882,7 +1887,8 @@
             "type": "Vegan",
             "sponsor": "",
             "bestInTownAward": "",
-            "yelpAlias": "majani-restaurant-chicago"
+            "yelpAlias": "majani-restaurant-chicago",
+            "closed": "true"
         },
         {
             "id": "126",
@@ -1900,7 +1906,9 @@
             "type": "Vegan",
             "sponsor": "",
             "bestInTownAward": "",
-            "yelpAlias": "majani-restaurant-chicago"
+            "yelpAlias": "majani-restaurant-chicago",
+            "closed": "true"
+            
         },
         {
             "id": "127",
@@ -2294,6 +2302,42 @@
             "sponsor": "",
             "bestInTownAward": "",
             "yelpAlias": ""
+        },
+        {
+            "id": "149",
+            "name": "Alice & Friends' Vegan Kitchen - Glenview",
+            "url": "http://aliceandfriendsvegankitchen.com",
+            "latitude": "42.09127489993721",
+            "longitude": "-87.82499097438438",
+            "address": {
+                "address": "2071 Tower Drive",
+                "city": "Glenview",
+                "state": "IL",
+                "zip": "60026"
+            },
+            "phone": "847.380.6068",
+            "type": "Vegan",
+            "bestInTownAward": "Top",
+            "sponsor": "Gold",
+            "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
+        },
+        {
+            "id": "250",
+            "name": "Alice & Friends' Vegan Kitchen - Oak Park",
+            "url": "http://aliceandfriendsvegankitchen.com",
+            "latitude": "41.88781326884162",
+            "longitude": "-87.8021672322511",
+            "address": {
+                "address": "104 North Marion Street",
+                "city": "Oak Park",
+                "state": "IL",
+                "zip": "60301"
+            },
+            "phone": "708.632.8003",
+            "type": "Vegan",
+            "bestInTownAward": "Top",
+            "sponsor": "Gold",
+            "yelpAlias": "alice-and-friends-vegan-kitchen-chicago-2"
         }
    ]
 }
